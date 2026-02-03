@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Priya ❤️</title>
+<style>
+body{
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  font-family: 'Arial', sans-serif;
+  color:white;
+  text-align:center;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.box{
+  background: rgba(0,0,0,0.3);
+  padding:30px;
+  border-radius:20px;
+}
+h1{font-size:40px;}
+p{font-size:20px;}
+.heart{
+  font-size:50px;
+  animation: beat 1s infinite;
+}
+@keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.2);}
+}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Priya ❤️</h1>
+  <p>You are my favorite forever</p>
+  <p>Our Special Date: <b>25 September</b></p>
+  <p>Yours always,<br><b>Rabbi Hasan</b></p>
+  <div class="heart">💖</div>
+</div>
+</body>
+</html>
